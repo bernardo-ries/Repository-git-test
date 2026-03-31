@@ -6,9 +6,9 @@ local goblinConfig = {
   lookType = 58,
   groupId = "goblins",
 
-  speed = 300,
+  speed = 125,
   healthFactor = 1,
-  weakFromPower = 680,
+  weakFromPower = 380,
 
   colorMapBaseName = "goblin",
   randomColorMapChance = 70,
